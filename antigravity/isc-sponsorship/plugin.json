@@ -1,0 +1,10 @@
+﻿{
+    "name":  "isc-sponsorship",
+    "displayName":  "ISC Sponsorship",
+    "version":  "1.0.0",
+    "description":  "Sponsorship workflows for the ISC Formula Student Racing Team: prospect research, outreach, proposals, pipeline review, and sponsor deliverable tracking, all backed by the team\u0027s shared Notion workspace.",
+    "author":  {
+                   "name":  "ISC Formula Student Racing Team"
+               },
+    "repository":  "https://github.com/isc-fs/IFS-plugins"
+}

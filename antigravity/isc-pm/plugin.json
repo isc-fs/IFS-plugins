@@ -1,0 +1,10 @@
+﻿{
+    "name":  "isc-pm",
+    "displayName":  "ISC Project Management",
+    "version":  "1.0.0",
+    "description":  "Project management for the ISC Formula Student Racing Team. Maintains the season roadmap, triages who owes what across departments, and produces the weekly board report from the team\u0027s shared Notion workspace.",
+    "author":  {
+                   "name":  "ISC Formula Student Racing Team"
+               },
+    "repository":  "https://github.com/isc-fs/IFS-plugins"
+}

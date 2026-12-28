@@ -36,6 +36,10 @@ The packaged files live in `dist/`. Download one and open it in the Claude deskt
 app to install it. Use this only if the marketplace route fails, because a file
 installed this way never learns that a newer version exists.
 
+### For Antigravity
+
+Native Antigravity versions of all four plugins live in [`antigravity/`](antigravity/README.md) with root-level `plugin.json` manifests and portable relative reference paths (`../../references/...`). See [`antigravity/README.md`](antigravity/README.md) for Windows and macOS/Linux install commands.
+
 ---
 
 ## What is in each plugin
